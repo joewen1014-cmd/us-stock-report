@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>V5 B 美股完整報告 | 2026-12-17</title>
+    <title>V5 B 美股完整報告 | 2026-12-18</title>
     <style>
     :root{font-family:system-ui,"Noto Sans TC",sans-serif;color:#1d2939;background:#f4f6f9}
     body{max-width:1100px;margin:0 auto;padding:24px}h1{margin-bottom:4px}
@@ -13,26 +13,26 @@
     .pass{color:#176b45}.fail{color:#b42318}li{padding:3px 0}.warning{color:#b54708;font-weight:600}
     .assessment{background:#f5f8fd;border-left:3px solid #6b86b5;padding:12px;border-radius:6px}
     summary{cursor:pointer}.stock-card>summary{list-style-position:inside;padding:4px 0}.stock-content{padding-top:12px}nav a{margin-right:12px;color:#2453a5}
-    .stale-warning{border:1px solid #d97706;border-radius:8px;padding:12px;margin:12px 0;color:#fbbf24;background:rgba(217,119,6,.12)} </style></head><body data-session="2026-12-17" data-scan="50276100540">
-    <h1>V5 B 美股完整技術報告</h1><p class="muted">交易日 2026-12-17 · 策略 V5-MA50-MA10-ATR2-RATCHET · 資料已驗證：True</p>
-    <p class="muted">HTML 產生時間：2026-12-18 19:07:31（台灣） · 資料掃描 Run ID：50276100540</p>
+    .stale-warning{border:1px solid #d97706;border-radius:8px;padding:12px;margin:12px 0;color:#fbbf24;background:rgba(217,119,6,.12)} </style></head><body data-session="2026-12-18" data-scan="50398393292">
+    <h1>V5 B 美股完整技術報告</h1><p class="muted">交易日 2026-12-18 · 策略 V5-MA50-MA10-ATR2-RATCHET · 資料已驗證：True</p>
+    <p class="muted">HTML 產生時間：2026-12-19 07:07:44（台灣） · 資料掃描 Run ID：50398393292</p>
     <p class="muted">資料來源：Tiingo 正式收盤資料。此時間為 HTML 產生時間，非 GitHub Pages 發布完成時間。</p>
     <p>注意：此為已完成交易日收盤資料，不是即時行情；資料不含即時新聞、財報或估值分析。</p>
     <section><h2>買賣訊號</h2>
-    <p><b>執行時間</b> 2026-12-18 美股正式開盤</p>
-    <p>QQQ MA200 防守未啟動｜QQQ 收盤 $667.39｜MA200 $686.01｜連續低於均線 24 個交易日（門檻 40 日）
-QQQ 近 20 日 +1.19%｜正常配置
+    <p><b>執行時間</b> 2026-12-21 美股正式開盤</p>
+    <p>QQQ MA200 防守未啟動｜QQQ 收盤 $677.90｜MA200 $686.36｜連續低於均線 25 個交易日（門檻 40 日）
+QQQ 近 20 日 +5.09%｜正常配置
 週目標 20%／檔｜MA10 上限 10%／檔｜短線反彈上限 10%，限 1 檔</p>
     <h3>賣出訊號</h3>
     <p id="sell-view-instructions">由 Telegram 報告連結開啟，即可查看持倉的賣出訊號。</p>
     <p id="sell-view-empty" hidden>目前持倉無已確認的賣出或減碼訊號。</p>
     <p>個人出場價位與金額請見 Telegram。</p>
     <ul id="sell-view-list"></ul>
-    <p><b>今日 Top 5</b> AMD</p><p>週再平衡｜12/21 開盤前再確認。屆時須仍入選 Top 5，且 QQQ 防守允許買入。</p>
+    <p><b>今日 Top 5</b> AMZN、TEM</p>
     <h3>買入訊號</h3>
     <p hidden id="personal-buy"></p>
-    <p><b>MA10 提前進場候選（每檔上限 10%）</b> 無</p>
-    <p><b>短線反彈候選（限一檔，上限 10%）</b> 無</p>
+    <p><b>週再平衡候選（每檔持倉目標 20%）</b> AMZN, TEM</p>
+    <p><b>短線反彈候選（限一檔，上限 10%）</b> 週再平衡日不開反彈倉</p>
     <p class="muted">以上為技術篩選。先處理賣出，週中先看 MA10，再看反彈，受持倉、停損重入與可用現金限制。</p></section>
     <details class="card strategy-guide">
     <summary><b>📘 完整交易策略說明（點擊展開）</b></summary>
@@ -55,220 +55,220 @@ QQQ 近 20 日 +1.19%｜正常配置
       <h3>6. QQQ MA200 防守</h3>
       <p>以 QQQ 調整後收盤價與含當日的 200 交易日均線比較。連續 40 個交易日收在均線下方時，自下一正式交易日開盤暫停新買進及加碼，包含週調整買進、MA10 提前進場、短線反彈及 ATR 停損後買回。QQQ 收盤回到均線或其上，自下一正式交易日開盤恢復一般買進規則。賣出與減碼照原規則。</p>
       <h3>7. 股票範圍與風險</h3>
-      <p>SBET、NVDQ僅追蹤、不納入主策略買入；QQQ 提供相對強弱與 MA200 防守判定。提前進場為可選例外，參數尚未經獨立樣本外驗證；所有訊號均不保證獲利。</p>
+      <p>GRMN、SBET、NVDQ 僅追蹤行情，不參與 V5 排名、週再平衡、MA10 提前進場或短線反彈。QQQ 提供相對強弱與 MA200 防守判定。提前進場為可選例外，參數尚未經獨立樣本外驗證；所有訊號均不保證獲利。</p>
       <p class="muted">從 Telegram 的報告連結開啟時，瀏覽器會依持倉篩選賣出訊號。</p>
     </div></details>
     <section><h2>完整技術掃描（19 檔可計算標的）</h2><p>每檔股票預設收合；點選代號展開技術指標、條件、判讀與風險。</p></section>
-    <details class="card stock-card" id="AMD">
-        <summary><b>AMD</b> <span class="tag">Top 5 第 1 名</span> <span class="tag">等待週再平衡</span></summary><div class="stock-content">
+    <details class="card stock-card" id="AMZN">
+        <summary><b>AMZN</b> <span class="tag">Top 5 第 1 名</span> <span class="tag">週再平衡候選</span></summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$441.24</strong></div><div>RS20<strong>-5.53%</strong></div>
-        <div>前三日收盤高點<strong>$454.45</strong></div>
-        <div>收盤<strong>$507.18</strong></div><div>MA10<strong>$435.03</strong></div><div>MA50<strong>$496.19</strong></div>
-        <div>RS63<strong>-2.00%</strong></div><div>RSI14<strong>56.9</strong></div>
-        <div>MACD 柱<strong>+7.706</strong></div><div>成交量比<strong>0.89x</strong></div>
-        <div>ATR14<strong>$37.59</strong></div></div>
-        <p>MA10：433.354 → 435.029（+1.675）；
-        MA50 五日：515.598 → 496.189（-19.409）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>等待週再平衡｜12/21 開盤前再確認</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 落後 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>已入選 Top 5 第 1 名</p><div class='assessment'><b>綜合判讀：</b>等待週再平衡｜12/21 開盤前再確認<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +16.59%；距 MA50 +2.22%；ATR/股價 7.41%。 MA10斜率 +1.675；MA50五日斜率 -19.409。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="TSLA">
+        <div>MA5<strong>$255.65</strong></div><div>RS20<strong>-2.37%</strong></div>
+        <div>前三日收盤高點<strong>$259.43</strong></div>
+        <div>收盤<strong>$264.38</strong></div><div>MA10<strong>$255.28</strong></div><div>MA50<strong>$256.59</strong></div>
+        <div>RS63<strong>+10.87%</strong></div><div>RSI14<strong>57.1</strong></div>
+        <div>MACD 柱<strong>+0.508</strong></div><div>成交量比<strong>2.05x</strong></div>
+        <div>ATR14<strong>$8.41</strong></div></div>
+        <p>MA10：254.291 → 255.277（+0.986）；
+        MA50 五日：256.491 → 256.593（+0.101）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='pass'>✓ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='fail'>✕ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>週再平衡候選｜持倉目標為總資產 20%</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 優於 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>已入選 Top 5 第 1 名</p><div class='assessment'><b>綜合判讀：</b>週再平衡候選｜持倉目標為總資產 20%<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +3.57%；距 MA50 +3.03%；ATR/股價 3.18%。 MA10斜率 +0.986；MA50五日斜率 +0.101。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="TEM">
+        <summary><b>TEM</b> <span class="tag">Top 5 第 2 名</span> <span class="tag">週再平衡候選</span></summary><div class="stock-content">
+        <div class="metrics">
+        <div>MA5<strong>$60.32</strong></div><div>RS20<strong>+8.49%</strong></div>
+        <div>前三日收盤高點<strong>$65.79</strong></div>
+        <div>收盤<strong>$67.71</strong></div><div>MA10<strong>$59.70</strong></div><div>MA50<strong>$66.30</strong></div>
+        <div>RS63<strong>-4.65%</strong></div><div>RSI14<strong>57.8</strong></div>
+        <div>MACD 柱<strong>+1.124</strong></div><div>成交量比<strong>1.09x</strong></div>
+        <div>ATR14<strong>$5.00</strong></div></div>
+        <p>MA10：59.242 → 59.704（+0.462）；
+        MA50 五日：67.702 → 66.298（-1.404）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='pass'>✓ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>週再平衡候選｜持倉目標為總資產 20%</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>已入選 Top 5 第 2 名</p><div class='assessment'><b>綜合判讀：</b>週再平衡候選｜持倉目標為總資產 20%<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +13.41%；距 MA50 +2.13%；ATR/股價 7.38%。 MA10斜率 +0.462；MA50五日斜率 -1.404。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="TSLA">
         <summary><b>TSLA</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$363.50</strong></div><div>RS20<strong>-3.20%</strong></div>
-        <div>前三日收盤高點<strong>$366.18</strong></div>
-        <div>收盤<strong>$376.03</strong></div><div>MA10<strong>$365.79</strong></div><div>MA50<strong>$381.24</strong></div>
-        <div>RS63<strong>+10.63%</strong></div><div>RSI14<strong>49.4</strong></div>
-        <div>MACD 柱<strong>-2.499</strong></div><div>成交量比<strong>0.70x</strong></div>
-        <div>ATR14<strong>$18.42</strong></div></div>
-        <p>MA10：370.660 → 365.787（-4.873）；
-        MA50 五日：382.128 → 381.240（-0.888）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 優於 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +2.80%；距 MA50 -1.37%；ATR/股價 4.90%。 MA10斜率 -4.873；MA50五日斜率 -0.888。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="AMZN">
-        <summary><b>AMZN</b>  </summary><div class="stock-content">
-        <div class="metrics">
-        <div>MA5<strong>$253.25</strong></div><div>RS20<strong>-4.30%</strong></div>
-        <div>前三日收盤高點<strong>$253.28</strong></div>
-        <div>收盤<strong>$259.43</strong></div><div>MA10<strong>$254.29</strong></div><div>MA50<strong>$256.39</strong></div>
-        <div>RS63<strong>+9.65%</strong></div><div>RSI14<strong>53.3</strong></div>
-        <div>MACD 柱<strong>-0.194</strong></div><div>成交量比<strong>1.05x</strong></div>
-        <div>ATR14<strong>$8.45</strong></div></div>
-        <p>MA10：254.226 → 254.291（+0.065）；
-        MA50 五日：256.408 → 256.386（-0.022）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='fail'>✕ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 優於 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +2.02%；距 MA50 +1.19%；ATR/股價 3.26%。 MA10斜率 +0.065；MA50五日斜率 -0.022。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="GRMN">
-        <summary><b>GRMN</b>  </summary><div class="stock-content">
-        <div class="metrics">
-        <div>MA5<strong>$273.71</strong></div><div>RS20<strong>-3.47%</strong></div>
-        <div>前三日收盤高點<strong>$275.68</strong></div>
-        <div>收盤<strong>$273.16</strong></div><div>MA10<strong>$279.15</strong></div><div>MA50<strong>$281.89</strong></div>
-        <div>RS63<strong>+7.07%</strong></div><div>RSI14<strong>41.4</strong></div>
-        <div>MACD 柱<strong>-1.474</strong></div><div>成交量比<strong>0.87x</strong></div>
-        <div>ATR14<strong>$8.28</strong></div></div>
-        <p>MA10：280.646 → 279.150（-1.496）；
-        MA50 五日：282.612 → 281.893（-0.719）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='fail'>✕ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 優於 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、45&lt;=RSI&lt;=80、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 -2.15%；距 MA50 -3.10%；ATR/股價 3.03%。 MA10斜率 -1.496；MA50五日斜率 -0.719。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="AAPL">
+        <div>MA5<strong>$372.33</strong></div><div>RS20<strong>-0.04%</strong></div>
+        <div>前三日收盤高點<strong>$376.03</strong></div>
+        <div>收盤<strong>$393.33</strong></div><div>MA10<strong>$364.06</strong></div><div>MA50<strong>$381.61</strong></div>
+        <div>RS63<strong>+13.38%</strong></div><div>RSI14<strong>55.3</strong></div>
+        <div>MACD 柱<strong>-0.286</strong></div><div>成交量比<strong>1.57x</strong></div>
+        <div>ATR14<strong>$18.48</strong></div></div>
+        <p>MA10：365.787 → 364.055（-1.732）；
+        MA50 五日：382.029 → 381.606（-0.423）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='fail'>✕ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 優於 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +8.04%；距 MA50 +3.07%；ATR/股價 4.70%。 MA10斜率 -1.732；MA50五日斜率 -0.423。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="AAPL">
         <summary><b>AAPL</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$330.86</strong></div><div>RS20<strong>-7.92%</strong></div>
-        <div>前三日收盤高點<strong>$332.67</strong></div>
-        <div>收盤<strong>$328.73</strong></div><div>MA10<strong>$339.74</strong></div><div>MA50<strong>$345.51</strong></div>
-        <div>RS63<strong>+5.20%</strong></div><div>RSI14<strong>35.2</strong></div>
-        <div>MACD 柱<strong>-3.030</strong></div><div>成交量比<strong>1.44x</strong></div>
-        <div>ATR14<strong>$7.04</strong></div></div>
-        <p>MA10：341.550 → 339.738（-1.812）；
-        MA50 五日：345.772 → 345.514（-0.258）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='fail'>✕ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 優於 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、45&lt;=RSI&lt;=80、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 -3.24%；距 MA50 -4.86%；ATR/股價 2.14%。 MA10斜率 -1.812；MA50五日斜率 -0.258。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="VOO">
+        <div>MA5<strong>$330.68</strong></div><div>RS20<strong>-8.37%</strong></div>
+        <div>前三日收盤高點<strong>$328.73</strong></div>
+        <div>收盤<strong>$337.76</strong></div><div>MA10<strong>$338.93</strong></div><div>MA50<strong>$345.46</strong></div>
+        <div>RS63<strong>+8.21%</strong></div><div>RSI14<strong>45.4</strong></div>
+        <div>MACD 柱<strong>-2.205</strong></div><div>成交量比<strong>3.27x</strong></div>
+        <div>ATR14<strong>$7.43</strong></div></div>
+        <p>MA10：339.738 → 338.927（-0.811）；
+        MA50 五日：345.938 → 345.461（-0.478）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 優於 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 -0.34%；距 MA50 -2.23%；ATR/股價 2.20%。 MA10斜率 -0.811；MA50五日斜率 -0.478。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="GRMN">
+        <summary><b>GRMN</b>  <span class="tag">僅追蹤行情</span></summary><div class="stock-content">
+        <div class="metrics">
+        <div>MA5<strong>$273.52</strong></div><div>RS20<strong>-4.08%</strong></div>
+        <div>前三日收盤高點<strong>$273.21</strong></div>
+        <div>收盤<strong>$274.54</strong></div><div>MA10<strong>$277.71</strong></div><div>MA50<strong>$282.02</strong></div>
+        <div>RS63<strong>+6.52%</strong></div><div>RSI14<strong>43.2</strong></div>
+        <div>MACD 柱<strong>-1.265</strong></div><div>成交量比<strong>5.34x</strong></div>
+        <div>ATR14<strong>$8.26</strong></div></div>
+        <p>MA10：279.150 → 277.712（-1.438）；
+        MA50 五日：282.473 → 282.015（-0.457）</p>
+        <p><b>操作分類：</b>僅追蹤行情</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 優於 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>不參與 V5 排名及交易</p><div class='assessment'><b>綜合判讀：</b>僅追蹤行情<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 -1.14%；距 MA50 -2.65%；ATR/股價 3.01%。 MA10斜率 -1.438；MA50五日斜率 -0.457。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="VOO">
         <summary><b>VOO</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$644.65</strong></div><div>RS20<strong>-2.74%</strong></div>
-        <div>前三日收盤高點<strong>$641.02</strong></div>
-        <div>收盤<strong>$660.95</strong></div><div>MA10<strong>$653.42</strong></div><div>MA50<strong>$682.94</strong></div>
-        <div>RS63<strong>+1.83%</strong></div><div>RSI14<strong>47.9</strong></div>
-        <div>MACD 柱<strong>-0.776</strong></div><div>成交量比<strong>1.00x</strong></div>
-        <div>ATR14<strong>$12.49</strong></div></div>
-        <p>MA10：655.273 → 653.420（-1.853）；
-        MA50 五日：689.529 → 682.939（-6.590）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 優於 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +1.15%；距 MA50 -3.22%；ATR/股價 1.89%。 MA10斜率 -1.853；MA50五日斜率 -6.590。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="MSFT">
+        <div>MA5<strong>$649.10</strong></div><div>RS20<strong>-3.17%</strong></div>
+        <div>前三日收盤高點<strong>$660.95</strong></div>
+        <div>收盤<strong>$670.70</strong></div><div>MA10<strong>$653.55</strong></div><div>MA50<strong>$682.13</strong></div>
+        <div>RS63<strong>+2.91%</strong></div><div>RSI14<strong>52.4</strong></div>
+        <div>MACD 柱<strong>+1.003</strong></div><div>成交量比<strong>0.81x</strong></div>
+        <div>ATR14<strong>$12.50</strong></div></div>
+        <p>MA10：653.420 → 653.553（+0.133）；
+        MA50 五日：688.450 → 682.127（-6.323）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 優於 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +2.62%；距 MA50 -1.68%；ATR/股價 1.86%。 MA10斜率 +0.133；MA50五日斜率 -6.323。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="MSFT">
         <summary><b>MSFT</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$430.37</strong></div><div>RS20<strong>-14.62%</strong></div>
-        <div>前三日收盤高點<strong>$428.19</strong></div>
-        <div>收盤<strong>$439.20</strong></div><div>MA10<strong>$443.68</strong></div><div>MA50<strong>$503.12</strong></div>
-        <div>RS63<strong>-3.65%</strong></div><div>RSI14<strong>37.1</strong></div>
-        <div>MACD 柱<strong>-2.930</strong></div><div>成交量比<strong>1.26x</strong></div>
-        <div>ATR14<strong>$15.54</strong></div></div>
-        <p>MA10：446.472 → 443.681（-2.791）；
-        MA50 五日：512.373 → 503.119（-9.254）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、45&lt;=RSI&lt;=80、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 -1.01%；距 MA50 -12.70%；ATR/股價 3.54%。 MA10斜率 -2.791；MA50五日斜率 -9.254。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="AMP">
+        <div>MA5<strong>$432.82</strong></div><div>RS20<strong>-14.36%</strong></div>
+        <div>前三日收盤高點<strong>$439.20</strong></div>
+        <div>收盤<strong>$452.15</strong></div><div>MA10<strong>$443.90</strong></div><div>MA50<strong>$501.71</strong></div>
+        <div>RS63<strong>-1.29%</strong></div><div>RSI14<strong>43.2</strong></div>
+        <div>MACD 柱<strong>-0.787</strong></div><div>成交量比<strong>2.17x</strong></div>
+        <div>ATR14<strong>$15.47</strong></div></div>
+        <p>MA10：443.681 → 443.896（+0.215）；
+        MA50 五日：510.915 → 501.710（-9.205）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、45&lt;=RSI&lt;=80、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +1.86%；距 MA50 -9.88%；ATR/股價 3.42%。 MA10斜率 +0.215；MA50五日斜率 -9.205。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="AMP">
         <summary><b>AMP</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$461.14</strong></div><div>RS20<strong>-8.57%</strong></div>
-        <div>前三日收盤高點<strong>$463.87</strong></div>
-        <div>收盤<strong>$464.43</strong></div><div>MA10<strong>$475.61</strong></div><div>MA50<strong>$495.40</strong></div>
-        <div>RS63<strong>-7.00%</strong></div><div>RSI14<strong>35.2</strong></div>
-        <div>MACD 柱<strong>-4.020</strong></div><div>成交量比<strong>1.14x</strong></div>
-        <div>ATR14<strong>$12.48</strong></div></div>
-        <p>MA10：479.074 → 475.612（-3.462）；
-        MA50 五日：498.483 → 495.402（-3.081）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、RS63&gt;-5%、45&lt;=RSI&lt;=80、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 -2.35%；距 MA50 -6.25%；ATR/股價 2.69%。 MA10斜率 -3.462；MA50五日斜率 -3.081。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="MU">
-        <summary><b>MU</b>  </summary><div class="stock-content">
+        <div>MA5<strong>$461.78</strong></div><div>RS20<strong>-9.63%</strong></div>
+        <div>前三日收盤高點<strong>$464.43</strong></div>
+        <div>收盤<strong>$470.05</strong></div><div>MA10<strong>$472.86</strong></div><div>MA50<strong>$494.85</strong></div>
+        <div>RS63<strong>-3.40%</strong></div><div>RSI14<strong>39.7</strong></div>
+        <div>MACD 柱<strong>-2.889</strong></div><div>成交量比<strong>3.01x</strong></div>
+        <div>ATR14<strong>$12.30</strong></div></div>
+        <p>MA10：475.612 → 472.864（-2.748）；
+        MA50 五日：497.956 → 494.854（-3.102）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='pass'>✓ Return63&gt;-15%</li><li class='pass'>✓ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、45&lt;=RSI&lt;=80、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 -0.60%；距 MA50 -5.01%；ATR/股價 2.62%。 MA10斜率 -2.748；MA50五日斜率 -3.102。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="AMD">
+        <summary><b>AMD</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$780.25</strong></div><div>RS20<strong>+20.72%</strong></div>
-        <div>前三日收盤高點<strong>$801.79</strong></div>
-        <div>收盤<strong>$859.81</strong></div><div>MA10<strong>$742.05</strong></div><div>MA50<strong>$796.42</strong></div>
-        <div>RS63<strong>-7.94%</strong></div><div>RSI14<strong>60.2</strong></div>
-        <div>MACD 柱<strong>+22.627</strong></div><div>成交量比<strong>1.17x</strong></div>
-        <div>ATR14<strong>$62.55</strong></div></div>
-        <p>MA10：732.175 → 742.046（+9.871）；
-        MA50 五日：825.775 → 796.422（-29.353）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='fail'>✕ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='pass'>✓ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +15.87%；距 MA50 +7.96%；ATR/股價 7.28%。 MA10斜率 +9.871；MA50五日斜率 -29.353。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="TEM">
-        <summary><b>TEM</b>  </summary><div class="stock-content">
-        <div class="metrics">
-        <div>MA5<strong>$57.79</strong></div><div>RS20<strong>+2.22%</strong></div>
-        <div>前三日收盤高點<strong>$58.37</strong></div>
-        <div>收盤<strong>$65.79</strong></div><div>MA10<strong>$59.24</strong></div><div>MA50<strong>$66.33</strong></div>
-        <div>RS63<strong>-8.08%</strong></div><div>RSI14<strong>55.5</strong></div>
-        <div>MACD 柱<strong>+0.597</strong></div><div>成交量比<strong>1.52x</strong></div>
-        <div>ATR14<strong>$5.03</strong></div></div>
-        <p>MA10：59.074 → 59.242（+0.168）；
-        MA50 五日：68.131 → 66.329（-1.801）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +11.05%；距 MA50 -0.81%；ATR/股價 7.64%。 MA10斜率 +0.168；MA50五日斜率 -1.801。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="TSM">
+        <div>MA5<strong>$459.75</strong></div><div>RS20<strong>-0.26%</strong></div>
+        <div>前三日收盤高點<strong>$507.18</strong></div>
+        <div>收盤<strong>$512.84</strong></div><div>MA10<strong>$441.20</strong></div><div>MA50<strong>$494.03</strong></div>
+        <div>RS63<strong>-8.11%</strong></div><div>RSI14<strong>57.6</strong></div>
+        <div>MACD 柱<strong>+11.211</strong></div><div>成交量比<strong>1.01x</strong></div>
+        <div>ATR14<strong>$36.65</strong></div></div>
+        <p>MA10：435.029 → 441.199（+6.170）；
+        MA50 五日：511.689 → 494.032（-17.657）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='fail'>✕ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +16.24%；距 MA50 +3.81%；ATR/股價 7.15%。 MA10斜率 +6.170；MA50五日斜率 -17.657。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="TSM">
         <summary><b>TSM</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$332.41</strong></div><div>RS20<strong>-2.73%</strong></div>
-        <div>前三日收盤高點<strong>$333.40</strong></div>
-        <div>收盤<strong>$357.07</strong></div><div>MA10<strong>$336.01</strong></div><div>MA50<strong>$385.32</strong></div>
-        <div>RS63<strong>-10.45%</strong></div><div>RSI14<strong>50.1</strong></div>
-        <div>MACD 柱<strong>+1.551</strong></div><div>成交量比<strong>0.94x</strong></div>
-        <div>ATR14<strong>$17.58</strong></div></div>
-        <p>MA10：337.785 → 336.010（-1.775）；
-        MA50 五日：399.521 → 385.316（-14.205）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +6.27%；距 MA50 -7.33%；ATR/股價 4.92%。 MA10斜率 -1.775；MA50五日斜率 -14.205。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="GOOG">
+        <div>MA5<strong>$337.23</strong></div><div>RS20<strong>-4.25%</strong></div>
+        <div>前三日收盤高點<strong>$357.07</strong></div>
+        <div>收盤<strong>$355.06</strong></div><div>MA10<strong>$335.79</strong></div><div>MA50<strong>$383.26</strong></div>
+        <div>RS63<strong>-11.66%</strong></div><div>RSI14<strong>49.5</strong></div>
+        <div>MACD 柱<strong>+2.959</strong></div><div>成交量比<strong>0.77x</strong></div>
+        <div>ATR14<strong>$17.00</strong></div></div>
+        <p>MA10：336.010 → 335.792（-0.218）；
+        MA50 五日：396.956 → 383.258（-13.699）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='fail'>✕ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +5.74%；距 MA50 -7.36%；ATR/股價 4.79%。 MA10斜率 -0.218；MA50五日斜率 -13.699。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="GOOG">
         <summary><b>GOOG</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$264.80</strong></div><div>RS20<strong>-2.60%</strong></div>
-        <div>前三日收盤高點<strong>$263.04</strong></div>
-        <div>收盤<strong>$275.29</strong></div><div>MA10<strong>$271.65</strong></div><div>MA50<strong>$295.74</strong></div>
-        <div>RS63<strong>-12.67%</strong></div><div>RSI14<strong>46.8</strong></div>
-        <div>MACD 柱<strong>-0.120</strong></div><div>成交量比<strong>1.12x</strong></div>
-        <div>ATR14<strong>$9.90</strong></div></div>
-        <p>MA10：272.874 → 271.651（-1.223）；
-        MA50 五日：303.481 → 295.740（-7.741）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、MACD_hist&gt;0</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +1.34%；距 MA50 -6.91%；ATR/股價 3.60%。 MA10斜率 -1.223；MA50五日斜率 -7.741。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="ALAB">
-        <summary><b>ALAB</b>  </summary><div class="stock-content">
+        <div>MA5<strong>$267.56</strong></div><div>RS20<strong>-2.29%</strong></div>
+        <div>前三日收盤高點<strong>$275.29</strong></div>
+        <div>收盤<strong>$278.61</strong></div><div>MA10<strong>$271.36</strong></div><div>MA50<strong>$294.42</strong></div>
+        <div>RS63<strong>-12.02%</strong></div><div>RSI14<strong>49.1</strong></div>
+        <div>MACD 柱<strong>+0.771</strong></div><div>成交量比<strong>1.95x</strong></div>
+        <div>ATR14<strong>$9.74</strong></div></div>
+        <p>MA10：271.651 → 271.359（-0.292）；
+        MA50 五日：302.079 → 294.415（-7.664）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +2.67%；距 MA50 -5.37%；ATR/股價 3.49%。 MA10斜率 -0.292；MA50五日斜率 -7.664。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="MU">
+        <summary><b>MU</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$200.89</strong></div><div>RS20<strong>+8.52%</strong></div>
-        <div>前三日收盤高點<strong>$207.41</strong></div>
-        <div>收盤<strong>$237.81</strong></div><div>MA10<strong>$194.53</strong></div><div>MA50<strong>$236.31</strong></div>
-        <div>RS63<strong>-14.18%</strong></div><div>RSI14<strong>57.4</strong></div>
-        <div>MACD 柱<strong>+5.416</strong></div><div>成交量比<strong>1.12x</strong></div>
-        <div>ATR14<strong>$21.47</strong></div></div>
-        <p>MA10：192.504 → 194.535（+2.031）；
-        MA50 五日：253.041 → 236.307（-16.734）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='fail'>✕ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='pass'>✓ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +22.25%；距 MA50 +0.64%；ATR/股價 9.03%。 MA10斜率 +2.031；MA50五日斜率 -16.734。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="VRT">
+        <div>MA5<strong>$790.18</strong></div><div>RS20<strong>+11.70%</strong></div>
+        <div>前三日收盤高點<strong>$859.81</strong></div>
+        <div>收盤<strong>$806.37</strong></div><div>MA10<strong>$749.98</strong></div><div>MA50<strong>$791.84</strong></div>
+        <div>RS63<strong>-14.17%</strong></div><div>RSI14<strong>54.7</strong></div>
+        <div>MACD 柱<strong>+21.313</strong></div><div>成交量比<strong>1.69x</strong></div>
+        <div>ATR14<strong>$64.90</strong></div></div>
+        <p>MA10：742.046 → 749.975（+7.929）；
+        MA50 五日：818.966 → 791.836（-27.130）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='fail'>✕ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='fail'>✕ Close &gt; highest prior 3 closes</li><li class='pass'>✓ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +7.52%；距 MA50 +1.84%；ATR/股價 8.05%。 MA10斜率 +7.929；MA50五日斜率 -27.130。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="VRT">
         <summary><b>VRT</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$176.51</strong></div><div>RS20<strong>-3.27%</strong></div>
-        <div>前三日收盤高點<strong>$181.13</strong></div>
-        <div>收盤<strong>$190.33</strong></div><div>MA10<strong>$178.32</strong></div><div>MA50<strong>$200.11</strong></div>
-        <div>RS63<strong>-16.28%</strong></div><div>RSI14<strong>51.0</strong></div>
-        <div>MACD 柱<strong>+1.146</strong></div><div>成交量比<strong>1.16x</strong></div>
-        <div>ATR14<strong>$13.66</strong></div></div>
-        <p>MA10：179.841 → 178.320（-1.521）；
-        MA50 五日：207.486 → 200.106（-7.380）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +6.74%；距 MA50 -4.89%；ATR/股價 7.18%。 MA10斜率 -1.521；MA50五日斜率 -7.380。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="SMCI">
+        <div>MA5<strong>$180.41</strong></div><div>RS20<strong>-1.35%</strong></div>
+        <div>前三日收盤高點<strong>$190.33</strong></div>
+        <div>收盤<strong>$191.81</strong></div><div>MA10<strong>$178.35</strong></div><div>MA50<strong>$199.07</strong></div>
+        <div>RS63<strong>-14.97%</strong></div><div>RSI14<strong>51.6</strong></div>
+        <div>MACD 柱<strong>+1.977</strong></div><div>成交量比<strong>1.12x</strong></div>
+        <div>ATR14<strong>$13.04</strong></div></div>
+        <p>MA10：178.320 → 178.347（+0.027）；
+        MA50 五日：206.009 → 199.067（-6.942）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +7.55%；距 MA50 -3.65%；ATR/股價 6.80%。 MA10斜率 +0.027；MA50五日斜率 -6.942。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="ALAB">
+        <summary><b>ALAB</b>  </summary><div class="stock-content">
+        <div class="metrics">
+        <div>MA5<strong>$211.60</strong></div><div>RS20<strong>+8.62%</strong></div>
+        <div>前三日收盤高點<strong>$237.81</strong></div>
+        <div>收盤<strong>$240.62</strong></div><div>MA10<strong>$198.45</strong></div><div>MA50<strong>$234.18</strong></div>
+        <div>RS63<strong>-20.81%</strong></div><div>RSI14<strong>58.0</strong></div>
+        <div>MACD 柱<strong>+7.274</strong></div><div>成交量比<strong>1.05x</strong></div>
+        <div>ATR14<strong>$21.10</strong></div></div>
+        <p>MA10：194.535 → 198.454（+3.919）；
+        MA50 五日：249.654 → 234.178（-15.476）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='pass'>✓ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='fail'>✕ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='fail'>✕ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='pass'>✓ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>中期趨勢已站上 MA50；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>股價站上 MA10 與 MA50，趨勢位置較強，仍須量能與動能配合。 RSI位於觀察區間。</p><p>距 MA10 +21.25%；距 MA50 +2.75%；ATR/股價 8.77%。 MA10斜率 +3.919；MA50五日斜率 -15.476。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="SMCI">
         <summary><b>SMCI</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$22.47</strong></div><div>RS20<strong>+3.20%</strong></div>
-        <div>前三日收盤高點<strong>$23.04</strong></div>
-        <div>收盤<strong>$25.44</strong></div><div>MA10<strong>$22.85</strong></div><div>MA50<strong>$28.69</strong></div>
-        <div>RS63<strong>-27.52%</strong></div><div>RSI14<strong>51.4</strong></div>
-        <div>MACD 柱<strong>+0.414</strong></div><div>成交量比<strong>1.02x</strong></div>
-        <div>ATR14<strong>$1.96</strong></div></div>
-        <p>MA10：22.903 → 22.854（-0.049）；
-        MA50 五日：30.789 → 28.692（-2.097）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +11.32%；距 MA50 -11.33%；ATR/股價 7.71%。 MA10斜率 -0.049；MA50五日斜率 -2.097。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="NVDA">
+        <div>MA5<strong>$23.37</strong></div><div>RS20<strong>+4.22%</strong></div>
+        <div>前三日收盤高點<strong>$25.44</strong></div>
+        <div>收盤<strong>$26.06</strong></div><div>MA10<strong>$23.01</strong></div><div>MA50<strong>$28.36</strong></div>
+        <div>RS63<strong>-28.17%</strong></div><div>RSI14<strong>53.2</strong></div>
+        <div>MACD 柱<strong>+0.598</strong></div><div>成交量比<strong>1.24x</strong></div>
+        <div>ATR14<strong>$1.91</strong></div></div>
+        <p>MA10：22.854 → 23.007（+0.153）；
+        MA50 五日：30.382 → 28.358（-2.024）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +13.27%；距 MA50 -8.10%；ATR/股價 7.33%。 MA10斜率 +0.153；MA50五日斜率 -2.024。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="NVDA">
         <summary><b>NVDA</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$126.28</strong></div><div>RS20<strong>-9.93%</strong></div>
-        <div>前三日收盤高點<strong>$123.62</strong></div>
-        <div>收盤<strong>$137.77</strong></div><div>MA10<strong>$128.94</strong></div><div>MA50<strong>$175.90</strong></div>
-        <div>RS63<strong>-30.62%</strong></div><div>RSI14<strong>43.9</strong></div>
-        <div>MACD 柱<strong>+1.114</strong></div><div>成交量比<strong>1.16x</strong></div>
-        <div>ATR14<strong>$9.62</strong></div></div>
-        <p>MA10：130.215 → 128.935（-1.280）；
-        MA50 五日：186.878 → 175.898（-10.980）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、45&lt;=RSI&lt;=80</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +6.85%；距 MA50 -21.68%；ATR/股價 6.98%。 MA10斜率 -1.280；MA50五日斜率 -10.980。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="ETHA">
+        <div>MA5<strong>$129.02</strong></div><div>RS20<strong>-8.35%</strong></div>
+        <div>前三日收盤高點<strong>$137.77</strong></div>
+        <div>收盤<strong>$141.22</strong></div><div>MA10<strong>$129.18</strong></div><div>MA50<strong>$174.11</strong></div>
+        <div>RS63<strong>-29.32%</strong></div><div>RSI14<strong>46.1</strong></div>
+        <div>MACD 柱<strong>+2.210</strong></div><div>成交量比<strong>1.13x</strong></div>
+        <div>ATR14<strong>$9.45</strong></div></div>
+        <p>MA10：128.935 → 129.176（+0.241）；
+        MA50 五日：184.812 → 174.113（-10.699）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='pass'>✓ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='pass'>✓ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI位於觀察區間。</p><p>距 MA10 +9.32%；距 MA50 -18.89%；ATR/股價 6.69%。 MA10斜率 +0.241；MA50五日斜率 -10.699。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="ETHA">
         <summary><b>ETHA</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$32.15</strong></div><div>RS20<strong>-16.08%</strong></div>
-        <div>前三日收盤高點<strong>$32.35</strong></div>
-        <div>收盤<strong>$33.69</strong></div><div>MA10<strong>$32.79</strong></div><div>MA50<strong>$44.85</strong></div>
-        <div>RS63<strong>-36.23%</strong></div><div>RSI14<strong>37.7</strong></div>
-        <div>MACD 柱<strong>+0.277</strong></div><div>成交量比<strong>1.34x</strong></div>
-        <div>ATR14<strong>$2.03</strong></div></div>
-        <p>MA10：33.069 → 32.793（-0.276）；
-        MA50 五日：47.667 → 44.848（-2.819）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、45&lt;=RSI&lt;=80</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 +2.74%；距 MA50 -24.88%；ATR/股價 6.02%。 MA10斜率 -0.276；MA50五日斜率 -2.819。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="CRCL">
+        <div>MA5<strong>$32.43</strong></div><div>RS20<strong>-19.94%</strong></div>
+        <div>前三日收盤高點<strong>$33.69</strong></div>
+        <div>收盤<strong>$33.84</strong></div><div>MA10<strong>$32.71</strong></div><div>MA50<strong>$44.41</strong></div>
+        <div>RS63<strong>-37.33%</strong></div><div>RSI14<strong>38.3</strong></div>
+        <div>MACD 柱<strong>+0.444</strong></div><div>成交量比<strong>0.92x</strong></div>
+        <div>ATR14<strong>$2.00</strong></div></div>
+        <p>MA10：32.793 → 32.706（-0.087）；
+        MA50 五日：47.094 → 44.411（-2.683）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價未達高波動警戒值</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、45&lt;=RSI&lt;=80</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 +3.47%；距 MA50 -23.80%；ATR/股價 5.92%。 MA10斜率 -0.087；MA50五日斜率 -2.683。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="CRCL">
         <summary><b>CRCL</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$42.75</strong></div><div>RS20<strong>-17.05%</strong></div>
-        <div>前三日收盤高點<strong>$43.35</strong></div>
-        <div>收盤<strong>$44.86</strong></div><div>MA10<strong>$44.51</strong></div><div>MA50<strong>$63.89</strong></div>
-        <div>RS63<strong>-43.72%</strong></div><div>RSI14<strong>38.0</strong></div>
-        <div>MACD 柱<strong>+0.630</strong></div><div>成交量比<strong>1.02x</strong></div>
-        <div>ATR14<strong>$3.83</strong></div></div>
-        <p>MA10：44.587 → 44.512（-0.075）；
-        MA50 五日：67.862 → 63.888（-3.973）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、45&lt;=RSI&lt;=80</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 +0.78%；距 MA50 -29.78%；ATR/股價 8.55%。 MA10斜率 -0.075；MA50五日斜率 -3.973。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="MSTR">
+        <div>MA5<strong>$43.05</strong></div><div>RS20<strong>-17.24%</strong></div>
+        <div>前三日收盤高點<strong>$44.86</strong></div>
+        <div>收盤<strong>$45.58</strong></div><div>MA10<strong>$44.60</strong></div><div>MA50<strong>$63.18</strong></div>
+        <div>RS63<strong>-43.19%</strong></div><div>RSI14<strong>39.6</strong></div>
+        <div>MACD 柱<strong>+0.863</strong></div><div>成交量比<strong>0.99x</strong></div>
+        <div>ATR14<strong>$3.79</strong></div></div>
+        <p>MA10：44.512 → 44.600（+0.088）；
+        MA50 五日：67.085 → 63.183（-3.902）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='pass'>✓ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='pass'>✓ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能未明顯擴張</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、45&lt;=RSI&lt;=80</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 +2.20%；距 MA50 -27.86%；ATR/股價 8.31%。 MA10斜率 +0.088；MA50五日斜率 -3.902。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details><details class="card stock-card" id="MSTR">
         <summary><b>MSTR</b>  </summary><div class="stock-content">
         <div class="metrics">
-        <div>MA5<strong>$57.68</strong></div><div>RS20<strong>-36.09%</strong></div>
-        <div>前三日收盤高點<strong>$59.05</strong></div>
-        <div>收盤<strong>$58.80</strong></div><div>MA10<strong>$61.67</strong></div><div>MA50<strong>$108.81</strong></div>
-        <div>RS63<strong>-54.40%</strong></div><div>RSI14<strong>30.8</strong></div>
-        <div>MACD 柱<strong>+0.440</strong></div><div>成交量比<strong>1.04x</strong></div>
-        <div>ATR14<strong>$6.70</strong></div></div>
-        <p>MA10：62.886 → 61.670（-1.216）；
-        MA50 五日：119.102 → 108.813（-10.289）</p>
-        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='fail'>✕ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、45&lt;=RSI&lt;=80</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 -4.65%；距 MA50 -45.96%；ATR/股價 11.40%。 MA10斜率 -1.216；MA50五日斜率 -10.289。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details>
+        <div>MA5<strong>$57.48</strong></div><div>RS20<strong>-36.42%</strong></div>
+        <div>前三日收盤高點<strong>$58.80</strong></div>
+        <div>收盤<strong>$59.15</strong></div><div>MA10<strong>$61.14</strong></div><div>MA50<strong>$106.97</strong></div>
+        <div>RS63<strong>-56.32%</strong></div><div>RSI14<strong>31.3</strong></div>
+        <div>MACD 柱<strong>+0.856</strong></div><div>成交量比<strong>1.03x</strong></div>
+        <div>ATR14<strong>$6.52</strong></div></div>
+        <p>MA10：61.670 → 61.145（-0.525）；
+        MA50 五日：117.095 → 106.967（-10.129）</p>
+        <details><summary>查看完整條件判斷</summary><p><b>週再平衡</b></p><ul><li class='fail'>✕ Close&gt;MA50</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='pass'>✓ MACD_hist&gt;0</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>MA10 提前進場</b></p><ul><li class='fail'>✕ Close&gt;MA10</li><li class='pass'>✓ Close&lt;=MA50 or new Top5</li><li class='fail'>✕ MA10 rising</li><li class='fail'>✕ MA50 5-session slope &gt;= 0</li><li class='fail'>✕ Return63&gt;-15%</li><li class='fail'>✕ RS63&gt;-5%</li><li class='fail'>✕ 45&lt;=RSI&lt;=80</li><li class='fail'>✕ MACD_hist rises 4 consecutive sessions</li><li class='pass'>✓ Volume&gt;0.5x</li></ul><p><b>短線反彈進場</b></p><ul><li class='pass'>✓ Close &lt;= MA50</li><li class='pass'>✓ MA50 5-session slope &lt; 0</li><li class='pass'>✓ Close &gt; highest prior 3 closes</li><li class='fail'>✕ RS20 &gt; 5pp</li><li class='fail'>✕ 40 &lt;= RSI14 &lt;= 80</li><li class='pass'>✓ Volume &gt; 0.5x</li><li class='pass'>✓ 20 aligned sessions</li></ul></details><p><b>操作分類：</b>觀察</p><p><b>證據：</b>仍低於 MA50，反彈尚非中期反轉；RS63 落後 QQQ；量能不低於20日均量</p><p><b>風險：</b>ATR/股價偏高，注意波動</p><p><b>主策略資格：</b>未通過：Close&gt;MA50、Return63&gt;-15%、RS63&gt;-5%、45&lt;=RSI&lt;=80</p><div class='assessment'><b>綜合判讀：</b>觀察<p>短中期價格位置尚未同步轉強，避免單憑一項指標判斷。 RSI 低於反彈進場區間。</p><p>距 MA10 -3.26%；距 MA50 -44.70%；ATR/股價 11.02%。 MA10斜率 -0.525；MA50五日斜率 -10.129。</p><p class='muted'>此為既定技術條件的解讀，不是經回測驗證的新交易規則。</p></div></div></details>
     <section><h2>限制與風險</h2><p>價格採 Tiingo 調整後收盤價；實際券商價格、公司行動及稅費可能不同。技術訊號不是下單指令。MA10/MA50 斜率可能與單日漲跌方向不同。未納入新聞、基本面或盤中價格。</p>
     <p>本報告由 GitHub Actions 產生，無需付費 AI 服務。</p></section>
 <script>
